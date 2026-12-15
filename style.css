@@ -50,22 +50,45 @@ nav a:hover {
   margin-top: 78px;
   min-height: 520px;
   padding: 60px 30px;
-  background:
-    linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .55)),
+  background-color: #111111;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .35)),
     url("images/banner-hero.jpg.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-end;
   text-align: center;
   overflow: hidden;
 }
 
+.hero-banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.08) 0%,
+    rgba(0, 0, 0, 0.22) 65%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+  z-index: 2;
+}
+
 .hero-content {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   max-width: 960px;
   width: 100%;
 }
@@ -147,6 +170,7 @@ section {
   position: relative;
   overflow: hidden;
   background: white;
+  color: #333;
   padding: 35px;
   border-radius: 18px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
@@ -181,10 +205,13 @@ section {
 
 .card p {
   line-height: 1.8;
+  color: #333;
 }
 
 .gallery-img {
   width: 100%;
+  height: 220px;
+  object-fit: cover;
   display: block;
   border-radius: 15px;
   transition: .4s;
@@ -231,6 +258,7 @@ section {
   font-size: 26px;
   cursor: pointer;
   display: none;
+  z-index: 9998;
   box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
 }
 
@@ -262,8 +290,8 @@ section {
 
   .hero {
     margin-top: 104px;
-    min-height: 420px;
-    padding: 40px 18px;
+    min-height: 360px;
+    padding: 36px 18px;
   }
 
   .button-group {
