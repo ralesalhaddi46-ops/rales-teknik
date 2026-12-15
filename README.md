@@ -1,2 +1,2 @@
-# rales-teknik
+# RALES_TEKNIK
 Website resmi Rales Teknik
