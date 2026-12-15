@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://ralesalhaddi46-ops.github.io/rales-teknik/sitemap.xml
