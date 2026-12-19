@@ -27,78 +27,104 @@
   <link rel="stylesheet" href="style.css?v=4">
   <script src="script.js?v=4" defer></script>
 
-  <!-- STYLE TAMBAHAN GALERI -->
-  <style>
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-      margin-top: 35px;
-    }
 
-    .gallery-item {
-      overflow: hidden;
-      border-radius: 14px;
-      background: #202020;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
+<!-- GALERI RALES TEKNIK -->
+<section class="section dark-section" id="galeri">
+  <div class="container">
 
-    .gallery-item:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 30px rgba(218, 170, 35, 0.18);
-    }
+    <div class="section-heading">
+      <p class="section-label">DOKUMENTASI LAYANAN</p>
+      <h2>Galeri RALES TEKNIK</h2>
+      <p>
+        Berbagai jenis layanan instalasi dan
+        pemeliharaan kelistrikan RALES TEKNIK.
+      </p>
+    </div>
 
-    .gallery-item img {
-      display: block;
-      width: 100%;
-      height: 230px;
-      object-fit: cover;
-    }
+    <div class="gallery-grid">
 
-    .gallery-caption {
-      padding: 16px;
-      text-align: center;
-    }
+      <div class="gallery-item">
+        <img src="images/01-pengukuran-grounding.jpg"
+             alt="Ilustrasi pengukuran grounding">
+        <div class="gallery-caption">
+          Pengukuran Grounding
+        </div>
+      </div>
 
-    .gallery-caption h3 {
-      color: #e4b52c;
-      font-size: 16px;
-      margin: 0 0 6px;
-    }
+      <div class="gallery-item">
+        <img src="images/02-panel-mdp-sdp.jpg"
+             alt="Ilustrasi panel MDP dan SDP">
+        <div class="gallery-caption">
+          Panel MDP / SDP
+        </div>
+      </div>
 
-    .gallery-caption p {
-      color: #cccccc;
-      font-size: 13px;
-      margin: 0;
-    }
+      <div class="gallery-item">
+        <img src="images/03-instalasi-kabel-listrik.jpg"
+             alt="Ilustrasi instalasi kabel listrik">
+        <div class="gallery-caption">
+          Instalasi Kabel Listrik
+        </div>
+      </div>
 
-    .gallery-disclaimer {
-      color: #bbbbbb;
-      font-size: 12px;
-      text-align: center;
-      margin-top: 22px;
-    }
+      <div class="gallery-item">
+        <img src="images/04-saklar-stop-kontak.jpg"
+             alt="Ilustrasi pemasangan saklar dan stop kontak">
+        <div class="gallery-caption">
+          Saklar dan Stop Kontak
+        </div>
+      </div>
 
-    @media (max-width: 900px) {
-      .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
+      <div class="gallery-item">
+        <img src="images/05-panel-mcb.jpg"
+             alt="Ilustrasi panel MCB">
+        <div class="gallery-caption">
+          Panel MCB
+        </div>
+      </div>
 
-    @media (max-width: 600px) {
-      .gallery-grid {
-        grid-template-columns: 1fr;
-      }
+      <div class="gallery-item">
+        <img src="images/06-pemasangan-cctv.jpg"
+             alt="Ilustrasi pemasangan CCTV">
+        <div class="gallery-caption">
+          Pemasangan CCTV
+        </div>
+      </div>
 
-      .gallery-item img {
-        height: 240px;
-      }
-    }
-  </style>
-</head>
+      <div class="gallery-item">
+        <img src="images/07-instalasi-plts.jpg"
+             alt="Ilustrasi instalasi panel surya">
+        <div class="gallery-caption">
+          Instalasi PLTS
+        </div>
+      </div>
 
-<body>
+      <div class="gallery-item">
+        <img src="images/08-pengujian-instalasi-listrik.jpg"
+             alt="Ilustrasi pengujian instalasi listrik">
+        <div class="gallery-caption">
+          Pengujian Instalasi Listrik
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/09-panel-kontrol-otomasi.jpg"
+             alt="Ilustrasi panel kontrol dan otomasi">
+        <div class="gallery-caption">
+          Panel Kontrol dan Otomasi
+        </div>
+      </div>
+
+    </div>
+
+    <p class="gallery-disclaimer">
+      Catatan: Gambar merupakan ilustrasi AI,
+      bukan dokumentasi pekerjaan nyata.
+    </p>
+
+  </div>
+</section>
+
 
   <!-- HEADER -->
   <header class="header">
